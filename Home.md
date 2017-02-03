@@ -1,1 +1,3 @@
-Welcome to the FashionProject-ru wiki!
+Добро пожаловать на wiki проекта FashionProject!
+
+[Вопросы и ответы]
